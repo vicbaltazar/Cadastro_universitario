@@ -1,0 +1,89 @@
+{
+    "cadastro_onibus_universitario": {
+        "versao": "1.0",
+        "universidades": [
+            {
+                "id_universidade": "U001",
+                "nome": "Universidade de São Paulo",
+                "sigla": "USP",
+                "campus": "Ribeirão Preto",
+                "endereco": "Av. Bandeirantes, 3900 - Monte Alegre, Ribeirão Preto - SP, 14040-900"
+            },
+            {
+                "id_universidade": "U002",
+                "nome": "Faculdade de Tecnologia do Estado de São Paulo",
+                "sigla": "FATEC",
+                "campus":"Ribeirão Preto",
+                "endereco": "Av. Pio XII, 1255 - Vila Virginia, Ribeirão Preto - SP, 14030-250"
+            },
+            {
+                "id_universidade": "U003",
+                "nome": "Universidade Paulista",
+                "sigla": "UNIP",
+                "campus": "Ribeirão Preto",
+                "endereco": "Av. Carlos Consoni, 10 - Jardim Canada, Ribeirão Preto - SP, 14024-270"
+            },
+            {
+                "id_universidade": "U004",
+                "nome": "Serviço Nacional de Aprendizagem Comercial",
+                "sigla": "SENAC",
+                "campus": "Ribeirão Preto",
+                "endereco": "Rua Capitão Salomão, 2133 - Jardim Mosteiro, Ribeirão Preto - SP, 14085-430"
+            },
+            {
+                "id_universidade": "U005",
+                "nome": "Centro Universitário Barão de Mauá",
+                "sigla": "CBM",
+                "campus": "Ribeirão Preto",
+                "endereco": "R. Ramos de Azevedo, 423 - Jardim Paulista, Ribeirão Preto - SP, 14090-062"
+            }
+        ],
+        "estudantes": [
+            {
+                "id_estudante": "001",
+                "nome": "João Silva",
+                "curso": "Engenharia de Computação",
+                "turno": "Matutino",
+                "id_universidade": "U005",
+                "cadastro_ativo": true,
+                "data_cadastro": "2024-01-15"
+            },
+            {
+                "id_estudante": "002",
+                "nome": "Maria Oliveira",
+                "curso": "Administração",
+                "turno": "Vespertino",
+                "id_universidade": "U003",
+                "cadastro_ativo": false,
+                "data_cadastro": "2025-02-10"
+            },
+            {
+                "id_estudante": "003",
+                "nome": "Gustavo Pereira",
+                "curso": "Design Gráfico",
+                "turno": "Noturno",
+                "id_universidade": "U003",
+                "cadastro_ativo": false,
+                "data_cadastro": "2026-03-05"
+            },
+            {
+                "id_estudante": "004",
+                "nome": "Ana Costa",
+                "curso": "Direito",
+                "turno": "Matutino",
+                "id_universidade": "U002",
+                "cadastro_ativo": true,
+                "data_cadastro": "2025-04-20"
+            },
+            {
+                "id_estudante": "005",
+                "nome": "Lucas Fernandes",
+                "curso": "Medicina",
+                "turno": "Vespertino",
+                "id_universidade": "U001",
+                "cadastro_ativo": true,
+                "data_cadastro": "2023-05-12"
+            }
+        ]
+    }
+}
